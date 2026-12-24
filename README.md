@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hello world, I'm FoxMatthews 🎮
 
-<!--
-**FoxMatthews/FoxMatthews** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer · TypeScript & Next.js
 
-Here are some ideas to get you started:
+> Hey folks! I'm an iOS developer. Coding in Lua. Into digital art. Speaks German. 🎧 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** Swift & iOS, Elixir, Go, Scala, C++, Julia, Python & PyTorch
+
+### Curious about
+
+- automation
+- developer tooling
+- web performance
+
+### When I'm not coding
+
+- Big on espresso
+- A firm believer in good documentation
+
+### What I'm up to
+
+- 📚 Learning Swift and C#
+- 🔨 Building a weekend experiment
+
+### Who am I
+
+- 🗣️ Conversational Japanese
+- 📍 Based in Xian
+- 🔭 Currently building a self-hosted dashboard
+
+_Cheers!_
